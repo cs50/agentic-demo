@@ -81,6 +81,8 @@ export default {
     // HelloMessage.session in server/protocol.ts). Only the dev deck sends it.
     __HUB_SESSION__: JSON.stringify(randomUUID()),
   },
+  // Slidev resolves the editor's virtual setup module during the Vite transform.
+  optimizeDeps: { exclude: ['@slidev/addon-monaco'] },
   plugins: [liveFileWriter()],
   server: {
     hmr: {
