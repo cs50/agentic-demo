@@ -20,6 +20,7 @@ shiki:
 drawings:
   persist: false
 mdc: true
+monaco: true
 layout: cover
 class: text-center
 ---

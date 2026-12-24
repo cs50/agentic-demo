@@ -213,7 +213,7 @@ onMounted(async () => {
 
   // Explicit extension: the package's wildcard export doesn't add it, and
   // Vite would otherwise treat the extensionless URL as a page route.
-  const { default: setup } = await import('@slidev/client/setup/monaco.ts')
+  const { default: setup } = await import('@slidev/addon-monaco/client/setup-monaco.ts')
   const result = await setup()
   monaco = result.monaco
   if (!container.value) return // unmounted while loading
