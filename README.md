@@ -8,7 +8,7 @@ Download the PDF from the [latest release](https://github.com/cs50/agentic-demo/
 
 ## Run the deck
 
-You need [Node.js](https://nodejs.org) 22.12 or newer and [pnpm](https://pnpm.io) 11.
+You need [Node.js](https://nodejs.org) 22.12 or newer and [pnpm](https://pnpm.io) 11 or newer.
 
 ```sh
 git clone https://github.com/cs50/agentic-demo.git
