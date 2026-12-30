@@ -31,11 +31,12 @@ jobs:
 
       - uses: pnpm/action-setup@v6
         with:
-          version: 11
+          # "12" would keep the older version that this action comes with
+          version: latest-12
 
       - uses: actions/setup-node@v7
         with:
-          node-version: 24
+          node-version: 26
           cache: pnpm
 
       - name: install
